@@ -164,7 +164,7 @@
         address_filler: address_filler {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&none &kp L &kp E &kp V &kp E &kp L &kp SPACE &kp N1 &kp N0 &kp COMMA &kp SPACE &kp NUMBER_1 &kp N0 &kp SPACE &kp S &kp H &kp E &kp L &kp L &kp E &kp Y &kp SPACE &kp S &kp T &kp COMMA &kp SPACE &kp S &kp Y &kp D &kp N &kp E &kp Y &kp>;
+            bindings = <&none &kp L &kp E &kp V &kp E &kp L &kp SPACE &kp N1 &kp N0 &kp COMMA &kp SPACE &kp NUMBER_1 &kp N0 &kp SPACE &kp S &kp H &kp E &kp L &kp L &kp E &kp Y &kp SPACE &kp S &kp T &kp COMMA &kp SPACE &kp S &kp Y &kp D &kp N &kp E &kp Y &to 0>;
             label = "ADDRESS_FILLER";
         };
 
