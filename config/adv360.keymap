@@ -220,7 +220,7 @@
         MPRINTSCREEN: MPRINTSCREEN {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LS(LG(N5))>;
+            bindings = <&kp LS(LG(NUMBER_1))>;
             label = "MPRINTSCREEN";
         };
     };
